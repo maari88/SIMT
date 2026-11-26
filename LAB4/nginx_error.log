@@ -1,0 +1,15 @@
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: worker process 107 exited with code 0
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: worker process 111 exited with code 0
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: worker process 112 exited with code 0
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: worker process 115 exited with code 0
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: worker process 118 exited with code 0
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: signal 29 (SIGIO) received
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: signal 17 (SIGCHLD) received from 107
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: signal 17 (SIGCHLD) received from 109
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: worker process 109 exited with code 0
+proxy  | 2026/11/26 20:32:35 [notice] 1#1: signal 29 (SIGIO) received
+proxy  | 2026/11/26 20:32:53 [error] 145#145: *11 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.3:8080/", host: "127.0.0.1:8080"
+proxy  | 2026/11/26 20:32:53 [warn] 145#145: *11 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.3:8080/", host: "127.0.0.1:8080"
+proxy  | 2026/11/26 20:32:53 [error] 145#145: *11 connect() failed (111: Connection refused) while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.2:8080/", host: "127.0.0.1:8080"
+proxy  | 2026/11/26 20:32:53 [warn] 145#145: *11 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.2:8080/", host: "127.0.0.1:8080"
+proxy  | 172.19.0.1 - - [26/Nov/2026:20:32:53 +0000] "GET / HTTP/1.1" 502 157 "-" "curl/8.18.0" "-"
