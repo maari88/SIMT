@@ -1,0 +1,8 @@
+# 1. Виявлення SYN-сканування портів (базова лінія: ~1.2 SYN/с від усіх 7 клієнтів; поріг: >50 SYN за 5 с від одного джерела)
+alert tcp any any -> 10.41.173.0/24 any (msg:"CUSTOM SYN Port Scan Detected"; flags:S,12; threshold:type threshold, track by_src, count 50, seconds 5; sid:1000001; rev:1;)
+
+# 2. Виявлення UDP Flood на вебсервер (базова лінія: 0 UDP/с на .17; поріг: >500 UDP за 1 с на ціль)
+alert udp any any -> 10.41.173.17 any (msg:"CUSTOM UDP Flood Attack Detected"; threshold:type threshold, track by_dst, count 500, seconds 1; sid:1000002; rev:1;)
+
+# 3. Виявлення сплеску ICMP Port Unreachable від вебсервера (побічний індикатор UDP flood по закритих портах)
+alert icmp 10.41.173.17 any -> any any (msg:"CUSTOM ICMP Port Unreachable Spike from Web Server"; itype:3; icode:3; threshold:type threshold, track by_src, count 10, seconds 10; sid:1000003; rev:1;)
