@@ -1,0 +1,24 @@
+{
+  "pcap": "lr5_v01.pcap",
+  "port_scan": {
+    "source_ip": "10.41.173.181",
+    "target_ip": "10.41.173.17",
+    "start_utc": "2026-11-03T09:02:40.856137000+0000",
+    "end_utc": "2026-11-03T09:02:42.320356000+0000",
+    "syn_count": 1031,
+    "unique_ports": 1031
+  },
+  "dos_attack": {
+    "type": "UDP Flood",
+    "target_ip": "10.41.173.17",
+    "start_utc": "2026-11-03T09:06:38.369821000+0000",
+    "end_utc": "2026-11-03T09:07:29.641944000+0000",
+    "packet_count": 126408,
+    "unique_spoofed_sources": 126406
+  },
+  "custom_suricata_alerts": {
+    "CUSTOM SYN Port Scan Detected": 20,
+    "CUSTOM UDP Flood Attack Detected": 219,
+    "CUSTOM ICMP Port Unreachable Spike from Web Server": 5
+  }
+}
