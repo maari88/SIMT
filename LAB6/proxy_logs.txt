@@ -1,0 +1,25 @@
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 31
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 32
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 33
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 34
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 35
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 36
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 37
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 38
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 39
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 40
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 41
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 42
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 43
+proxy  | 2026/12/01 20:26:00 [notice] 1#1: start worker process 44
+proxy  | 172.19.0.1 - - [01/Dec/2026:20:26:06 +0000] "GET / HTTP/1.1" 200 16 "-" "Python-urllib/3.14" "-"
+proxy  | 172.19.0.1 - - [01/Dec/2026:20:28:44 +0000] "GET / HTTP/1.1" 499 0 "-" "Python-urllib/3.14" "-"
+proxy  | 2026/12/01 20:28:52 [error] 31#31: *5 connect() failed (113: Host is unreachable) while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.2:8000/", host: "127.0.0.1:8080"
+proxy  | 2026/12/01 20:28:52 [warn] 31#31: *5 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.2:8000/", host: "127.0.0.1:8080"
+proxy  | 172.19.0.1 - - [01/Dec/2026:20:28:55 +0000] "GET / HTTP/1.1" 502 157 "-" "curl/8.18.0" "-"
+proxy  | 2026/12/01 20:28:55 [error] 31#31: *5 connect() failed (113: Host is unreachable) while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.3:8000/", host: "127.0.0.1:8080"
+proxy  | 2026/12/01 20:28:55 [warn] 31#31: *5 upstream server temporarily disabled while connecting to upstream, client: 172.19.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.19.0.3:8000/", host: "127.0.0.1:8080"
+proxy  | 172.19.0.1 - - [01/Dec/2026:20:29:02 +0000] "GET / HTTP/1.1" 200 16 "-" "Python-urllib/3.14" "-"
+proxy  | 172.19.0.1 - - [01/Dec/2026:20:29:02 +0000] "GET / HTTP/1.1" 200 16 "-" "curl/8.18.0" "-"
+proxy  | 172.19.0.1 - - [01/Dec/2026:20:30:25 +0000] "GET / HTTP/1.1" 499 0 "-" "Python-urllib/3.14" "-"
+proxy  | 172.19.0.1 - - [01/Dec/2026:20:30:36 +0000] "GET / HTTP/1.1" 200 16 "-" "Python-urllib/3.14" "-"
