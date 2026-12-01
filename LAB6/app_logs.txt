@@ -1,0 +1,50 @@
+app-2  |  * Serving Flask app 'app'
+app-2  |  * Debug mode: off
+app-2  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+app-2  |  * Running on all addresses (0.0.0.0)
+app-2  |  * Running on http://127.0.0.1:8000
+app-2  |  * Running on http://172.18.0.4:8000
+app-2  | [33mPress CTRL+C to quit[0m
+app-2  | 172.19.0.4 - - [26/Nov/2026 19:46:06] "GET / HTTP/1.1" 200 -
+app-2  | 172.19.0.4 - - [26/Nov/2026 19:48:47] "GET / HTTP/1.1" 200 -
+app-2  | 172.19.0.4 - - [26/Nov/2026 19:50:45] "GET / HTTP/1.1" 200 -
+app-2  |  * Serving Flask app 'app'
+app-2  |  * Debug mode: off
+app-2  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+app-2  |  * Running on all addresses (0.0.0.0)
+app-2  |  * Running on http://127.0.0.1:8000
+app-2  |  * Running on http://172.18.0.4:8000
+app-2  | [33mPress CTRL+C to quit[0m
+app-2  | 172.19.0.4 - - [01/Dec/2026 20:25:10] "GET / HTTP/1.1" 200 -
+app-2  |  * Serving Flask app 'app'
+app-2  |  * Debug mode: off
+app-2  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+app-2  |  * Running on all addresses (0.0.0.0)
+app-2  |  * Running on http://127.0.0.1:8000
+app-2  |  * Running on http://172.18.0.4:8000
+app-2  | [33mPress CTRL+C to quit[0m
+app-1  | [33mPress CTRL+C to quit[0m
+app-1  | 172.19.0.4 - - [26/Nov/2026 20:26:15] "GET / HTTP/1.1" 200 -
+app-1  | 172.19.0.4 - - [26/Nov/2026 20:28:14] "GET / HTTP/1.1" 200 -
+app-1  | 172.19.0.4 - - [26/Nov/2026 20:37:37] "GET / HTTP/1.1" 200 -
+app-1  | 172.19.0.4 - - [26/Nov/2026 21:30:09] "GET / HTTP/1.1" 200 -
+app-1  | 172.19.0.4 - - [26/Nov/2026 21:34:28] "GET / HTTP/1.1" 200 -
+app-1  |  * Serving Flask app 'app'
+app-1  |  * Debug mode: off
+app-1  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+app-1  |  * Running on all addresses (0.0.0.0)
+app-1  |  * Running on http://127.0.0.1:8000
+app-1  |  * Running on http://172.18.0.3:8000
+app-1  | [33mPress CTRL+C to quit[0m
+app-1  | 172.19.0.4 - - [01/Dec/2026 20:26:06] "GET / HTTP/1.1" 200 -
+app-1  |  * Serving Flask app 'app'
+app-1  |  * Debug mode: off
+app-1  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+app-1  |  * Running on all addresses (0.0.0.0)
+app-1  |  * Running on http://127.0.0.1:8000
+app-1  |  * Running on http://172.18.0.3:8000
+app-1  | [33mPress CTRL+C to quit[0m
+app-1  | 172.19.0.4 - - [01/Dec/2026 20:29:02] "GET / HTTP/1.1" 200 -
+app-1  | 172.19.0.4 - - [01/Dec/2026 20:29:02] "GET / HTTP/1.1" 200 -
+app-1  | 172.19.0.4 - - [01/Dec/2026 20:30:27] "GET / HTTP/1.1" 200 -
+app-1  | 172.19.0.4 - - [01/Dec/2026 20:30:36] "GET / HTTP/1.1" 200 -
